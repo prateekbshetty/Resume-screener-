@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Result</title>
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<header>
+<h1>Resume Analysis Result</h1>
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Match Score: {{score}}%</h2>
+
+<h3>Matched Skills</h3>
+
+<ul>
+{% for skill in matched %}
+<li>{{skill}}</li>
+{% endfor %}
+</ul>
+
+<h3>Missing Skills</h3>
+
+<ul>
+{% for skill in missing %}
+<li>{{skill}}</li>
+{% endfor %}
+</ul>
+
+</div>
+
+</div>
+
+</body>
+</html>

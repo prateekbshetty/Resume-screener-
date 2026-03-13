@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Upload Resume</title>
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Upload Resume</h1>
+
+<nav>
+<a href="/">Home</a>
+<a href="/upload">Upload Resume</a>
+<a href="/creators">Creators</a>
+</nav>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Select Resume</h2>
+
+<form action="/analyze" method="POST" enctype="multipart/form-data">
+
+<input type="file" name="resume" required>
+
+<br><br>
+
+<button type="submit">Analyze Resume</button>
+
+</form>
+
+</div>
+
+</div>
+
+</body>
+</html>
